@@ -19,7 +19,7 @@
     "Author": "Ulasp",
     "Name": "DressUpWFriends",
     "InternalName": "DressUpWFriends",
-    "AssemblyVersion": "0.4.6.0",
+    "AssemblyVersion": "0.4.7.0",
     "Description": "Pair with a friend and dress them up: glamour, dyes, Customize+ and Penumbra mods. Everything is temporary until they decide to keep it.",
     "Punchline": "Dress up your friends, live.",
     "RepoUrl": "https://github.com/Ulasp-bit/DressUpWFriends",
@@ -34,8 +34,8 @@
     "DalamudApiLevel": 15,
     "IsHide": false,
     "IsTestingExclusive": false,
-    "DownloadLinkInstall": "https://github.com/Ulasp-bit/DressUpWFriends/releases/download/v0.4.6.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Ulasp-bit/DressUpWFriends/releases/download/v0.4.6.0/latest.zip",
-    "LastUpdate": "1797555317"
+    "DownloadLinkInstall": "https://github.com/Ulasp-bit/DressUpWFriends/releases/download/v0.4.7.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Ulasp-bit/DressUpWFriends/releases/download/v0.4.7.0/latest.zip",
+    "LastUpdate": "1797573010"
   }
 ]
