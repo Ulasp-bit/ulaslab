@@ -37,5 +37,27 @@
     "DownloadLinkInstall": "https://github.com/Ulasp-bit/DressUpWFriends/releases/download/v0.4.13.2/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Ulasp-bit/DressUpWFriends/releases/download/v0.4.13.2/latest.zip",
     "LastUpdate": "1797643193"
+  },
+  {
+    "Author": "Ulasp",
+    "Name": "Repository Manager",
+    "InternalName": "RepoCleaner",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Shows which custom plugin repositories none of your installed plugins came from, and removes the ones you pick. Everything you remove is kept in a list, so you can find it or restore it later.",
+    "Punchline": "Clean up the plugin repositories you no longer use.",
+    "RepoUrl": "https://github.com/Ulasp-bit/RepoCleaner",
+    "ApplicableVersion": "any",
+    "Tags": [
+      "repository",
+      "repo",
+      "cleanup",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadLinkInstall": "https://github.com/Ulasp-bit/RepoCleaner/releases/download/v0.1.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Ulasp-bit/RepoCleaner/releases/download/v0.1.0.0/latest.zip",
+    "LastUpdate": "1797669604"
   }
 ]
